@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KRYPTA STUDIOS | Ernesto Rodríguez Nariño — Santiago de Cuba</title>
+<meta name="description" content="Krypta Tattoo — Estudio de tatuaje y arte plástico en Altamira, Santiago de Cuba. Blackwork, Realismo, Neotradicional, 3D y más.">
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Cinzel:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{--ink:#0a0807;--gold:#c9a961;--gold-b:#e6c878;--gold-l:#f6e2a8;--gold-d:#8a6d35;--blood:#8c1c1c;--bone:#f3ead6;--dim:#cdc2a8;--a8:#a89c80}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--bone);font-family:'Inter',sans-serif;overflow-x:hidden}
+.font-goth{font-family:'UnifrakturCook',serif}
+.font-cinzel{font-family:'Cinzel',serif;letter-spacing:.05em}
+.font-cormorant{font-family:'Cormorant Garamond',serif}
+.gold-text{background:linear-gradient(180deg,#f6e2a8,#c9a961 45%,#8a6d35);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.rule-gold{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.rule-gold-thick{height:2px;background:linear-gradient(90deg,transparent,var(--gold-b) 20%,var(--gold) 50%,var(--gold-b) 80%,transparent)}
+.parchment{background:radial-gradient(ellipse at top left,rgba(201,169,97,.1),transparent 50%),radial-gradient(ellipse at bottom right,rgba(140,28,28,.08),transparent 50%),var(--ink)}
+.noise::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml;utf8,<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .3 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");opacity:.3;pointer-events:none;mix-blend-mode:overlay}
+.eyebrow{font-family:'Cinzel',serif;font-weight:600;letter-spacing:.4em;text-transform:uppercase;font-size:.90rem;color:var(--gold)}
+.btn-gold{background:linear-gradient(180deg,#c9a961,#8a6d35);color:#1a1208;border:1px solid #e6c878;padding:12px 32px;font-family:'Cinzel',serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;transition:transform .3s;text-decoration:none;display:inline-block}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 10px 25px -8px rgba(201,169,97,.4)}
+.btn-ghost{border:1px solid rgba(201,169,97,.4);color:var(--bone);padding:12px 32px;font-family:'Cinzel',serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;background:transparent;transition:background .3s;text-decoration:none;display:inline-block}
+.btn-ghost:hover{background:rgba(201,169,97,.08)}
+.stat-num{font-family:'Cinzel',serif;font-weight:800;background:linear-gradient(180deg,#f6e2a8,#c9a961,#8a6d35);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.orn-dot{width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px rgba(201,169,97,.6);display:inline-block}
+.vignette{box-shadow:inset 0 0 200px 60px rgba(0,0,0,.85)}
+@keyframes shimmer{0%,100%{filter:drop-shadow(0 0 18px rgba(201,169,97,.45)) drop-shadow(0 0 35px rgba(140,28,28,.2))}50%{filter:drop-shadow(0 0 30px rgba(230,200,120,.7)) drop-shadow(0 0 55px rgba(140,28,28,.3))}}
+.logo-pulse{animation:shimmer 5s ease-in-out infinite}
+/* LOGO */
+.logo-image-frame{position:relative;display:inline-block}
+.logo-image-circle{position:relative;border-radius:50%;overflow:hidden;background:var(--ink);border:3px solid #e6c878;box-shadow:0 0 8px rgba(230,200,120,.25),inset 0 0 12px rgba(0,0,0,.35)}
+.logo-image-circle img{width:100%;height:100%;object-fit:cover;display:block;filter:contrast(1.06) brightness(1.02)}
+.gold-polished{position:absolute;inset:0;border-radius:50%;background:linear-gradient(172deg,#fffaef 0%,#fff8dc 4%,#f6e2a8 10%,#ecd089 20%,#ddb867 32%,#c9a961 45%,#b8964f 58%,#a67e3a 72%,#8a6d35 86%,#6b5326 100%);mix-blend-mode:multiply;pointer-events:none}
+.gold-specular{position:absolute;inset:0;border-radius:50%;background:linear-gradient(155deg,rgba(255,255,245,.45) 0%,rgba(255,248,220,.25) 8%,rgba(246,226,168,.12) 18%,transparent 35%);mix-blend-mode:screen;pointer-events:none}
+.gold-sheen{position:absolute;inset:0;border-radius:50%;background:linear-gradient(108deg,transparent 38%,rgba(255,248,220,.10) 47%,rgba(255,255,250,.18) 50%,rgba(255,248,220,.10) 53%,transparent 62%);mix-blend-mode:screen;pointer-events:none}
+.nib-halo{position:absolute;top:75%;left:32%;transform:translate(-50%,-50%);width:21px;height:21px;border-radius:50%;background:radial-gradient(circle,rgba(255,248,220,.4) 0%,rgba(246,226,168,.2) 35%,transparent 70%);mix-blend-mode:screen;pointer-events:none;animation:haloPulse 3s ease-in-out infinite}
+@keyframes haloPulse{0%,100%{transform:translate(-50%,-50%) scale(.7);opacity:.5}50%{transform:translate(-50%,-50%) scale(1.3);opacity:1}}
+.nib-sparkle{position:absolute;top:75%;left:32%;transform:translate(-50%,-50%);width:24px;height:24px;pointer-events:none;mix-blend-mode:screen;animation:sparkleFloat 3s ease-in-out infinite}
+@keyframes sparkleFloat{0%,100%{transform:translate(-50%,-50%) scale(.8);opacity:.7}50%{transform:translate(-50%,-50%) scale(1.2);opacity:1}}
+.nib-sparkle svg{display:block;width:100%;height:100%}
+.logo-sm{width:72px;height:72px}
+/* NAV MARQUEE con destellos */
+.nav-gold{color:var(--gold);text-decoration:none;font-size:11px;font-family:'Cinzel',serif;font-weight:600;text-transform:uppercase;letter-spacing:.15em;text-shadow:0 0 3px rgba(201,169,97,.3);animation:navPulse 2.5s ease-in-out infinite;transition:color .3s;position:relative;overflow:hidden;white-space:nowrap}
+.nav-gold:hover{color:var(--gold-l);text-shadow:0 0 10px rgba(246,226,168,.7),0 0 20px rgba(201,169,97,.4);animation:none}
+@keyframes navPulse{0%,100%{color:var(--gold);text-shadow:0 0 3px rgba(201,169,97,.25)}50%{color:var(--gold-l);text-shadow:0 0 7px rgba(246,226,168,.6),0 0 14px rgba(201,169,97,.35),0 0 20px rgba(230,200,120,.2)}}
+.nav-gold::after{content:"✦";position:absolute;top:50%;left:-20px;transform:translateY(-50%);color:#f6e2a8;font-size:6px;text-shadow:0 0 4px rgba(246,226,168,.8);animation:sparkleSweep 3s linear infinite;opacity:0}
+.nav-gold:nth-child(1)::after{animation-delay:0s}.nav-gold:nth-child(3)::after{animation-delay:.5s}.nav-gold:nth-child(5)::after{animation-delay:1s}.nav-gold:nth-child(7)::after{animation-delay:1.5s}.nav-gold:nth-child(9)::after{animation-delay:2s}
+@keyframes sparkleSweep{0%{left:-20px;opacity:0}10%{opacity:1}90%{opacity:1}100%{left:calc(100% + 10px);opacity:0}}
+.nav-sep{color:rgba(201,169,97,.3);font-size:8px}
+.nav-marquee{display:flex;align-items:center;gap:16px;animation:navScroll 30s linear infinite;white-space:nowrap}
+.nav-marquee:hover{animation-play-state:paused}
+@keyframes navScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+/* SLIDESHOW */
+.slideshow{position:relative;width:100%;aspect-ratio:4/5;overflow:hidden;border:2px solid rgba(201,169,97,.2);background:#000}
+.slideshow img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease}
+.slideshow img.active{opacity:1}
+.slide-label{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.95));padding:10px;text-align:center;font-family:'Cinzel',serif;font-size:12px;letter-spacing:2px;color:var(--gold);text-transform:uppercase}
+/* STYLE NOTES */
+.style-note{padding:8px 0;border-bottom:1px solid rgba(201,169,97,.08);transition:all .5s;opacity:.35}
+.style-note.active{opacity:1;border-left:3px solid var(--gold);padding-left:10px;background:rgba(201,169,97,.05)}
+.style-note.active .style-name{color:var(--gold-l);text-shadow:0 0 8px rgba(246,226,168,.4)}
+.style-name{display:block;font-weight:600;font-size:13px;color:var(--gold);font-family:'Cinzel',serif;margin-bottom:2px;transition:all .5s}
+.style-desc{font-size:10px;line-height:1.5;color:var(--a8)}
+/* SECTIONS */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:translateY(0)}
+.frame{padding:8px;background:linear-gradient(135deg,#1a1612,#0c0907);border:1px solid rgba(201,169,97,.2);box-shadow:inset 0 0 0 1px rgba(0,0,0,.5),0 15px 40px -15px rgba(0,0,0,.8);position:relative}
+.frame::after{content:"";position:absolute;inset:5px;border:1px solid rgba(201,169,97,.15);pointer-events:none}
+.art-card{transition:transform .5s,box-shadow .5s;cursor:pointer;overflow:hidden}
+.art-card:hover{transform:translateY(-5px) scale(1.02);box-shadow:0 25px 50px -15px rgba(0,0,0,.8),0 0 0 1px rgba(201,169,97,.4)}
+.art-card img{transition:transform 1s,filter .5s;width:100%;height:100%;object-fit:cover}
+.art-card:hover img{transform:scale(1.08);filter:sepia(.2) contrast(1.1) brightness(.95)}
+.wax-seal{width:50px;height:50px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#b22323,#6a0c0c 60%,#3a0606);box-shadow:0 4px 12px rgba(0,0,0,.5),inset 0 -2px 6px rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center;font-family:'UnifrakturCook',serif;color:#f3ead6;font-size:1rem;transform:rotate(-8deg)}
+.section-title{font-family:'UnifrakturCook',serif;font-size:clamp(32px,5vw,48px);color:var(--gold);background:linear-gradient(180deg,#f6e2a8,#c9a961,#8a6d35);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px;line-height:1}
+.cv-list{list-style:none}
+.cv-list li{padding:5px 0;border-bottom:1px solid rgba(201,169,97,.06);font-size:12px;line-height:1.5}
+.cv-year{display:inline-block;font-family:'Cinzel',serif;color:var(--gold);font-weight:600;margin-right:10px;min-width:80px}
+/* TIMELINE */
+.tl-dot{width:12px;height:12px;border-radius:50%;background:var(--ink);border:2px solid var(--gold);box-shadow:0 0 0 4px rgba(201,169,97,.08),0 0 10px rgba(201,169,97,.3);flex-shrink:0;margin-top:4px}
+.tl-line{width:2px;background:linear-gradient(180deg,var(--gold),transparent);flex-shrink:0}
+/* DISCIPLINAS */
+.disc-card{padding:20px;border:1px solid rgba(201,169,97,.12);background:rgba(0,0,0,.3);transition:border-color .3s,transform .3s;text-align:center}
+.disc-card:hover{border-color:rgba(201,169,97,.4);transform:translateY(-3px)}
+.disc-icon{color:var(--gold);font-size:28px;margin-bottom:10px}
+.disc-name{font-family:'Cinzel',serif;font-size:14px;text-transform:uppercase;letter-spacing:.1em;color:var(--bone);margin-bottom:4px}
+.disc-desc{font-size:10px;color:var(--a8);line-height:1.4}
+/* CONTACT ICONS */
+.contact-icons{display:flex;gap:12px;justify-content:center;margin-top:16px}
+.contact-icon{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;text-decoration:none;font-size:18px;transition:transform .3s,box-shadow .3s}
+.contact-icon:hover{transform:translateY(-3px) scale(1.1);box-shadow:0 8px 20px rgba(0,0,0,.5)}
+.ci-call{background:linear-gradient(135deg,#8c1c1c,#5a0f0f)}
+.ci-sms{background:linear-gradient(135deg,#c9a961,#8a6d35)}
+.ci-wa{background:linear-gradient(135deg,#25d366,#128c7e)}
+.ci-fb{background:linear-gradient(135deg,#0084ff,#0066cc)}
+.ci-ig{background:linear-gradient(135deg,#f09433,#dc2743,#bc1888)}
+/* MARQUEE TOP */
+.marquee-top{display:flex;animation:scroll 30s linear infinite;white-space:nowrap}
+@keyframes scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.ember{position:absolute;bottom:-10px;width:2px;height:2px;border-radius:50%;background:var(--gold-b);box-shadow:0 0 6px var(--gold);opacity:0;animation:rise linear infinite}
+@keyframes rise{0%{transform:translateY(0);opacity:0}10%{opacity:.8}90%{opacity:.4}100%{transform:translateY(-100vh);opacity:0}}
+/* FORM */
+.reserve-form input,.reserve-form select,.reserve-form textarea{background:#000;border:1px solid rgba(201,169,97,.2);color:var(--bone);padding:10px;font-size:13px;font-family:inherit;width:100%}
+.reserve-form input:focus,.reserve-form select:focus,.reserve-form textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 8px rgba(201,169,97,.15)}
+.reserve-form textarea{min-height:50px;resize:vertical}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+::-webkit-scrollbar{width:8px}::-webkit-scrollbar-track{background:var(--ink)}::-webkit-scrollbar-thumb{background:var(--gold)}
+::selection{background:var(--blood);color:var(--bone)}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr!important}.bio-grid{grid-template-columns:1fr!important}.gallery-grid{grid-template-columns:repeat(2,1fr)!important}.awards-grid{grid-template-columns:repeat(2,1fr)!important}.expo-grid{grid-template-columns:1fr!important}.slideshow-grid{grid-template-columns:1fr!important}.form-row{grid-template-columns:1fr}}
+@media(max-width:500px){.gallery-grid{grid-template-columns:1fr!important}.awards-grid{grid-template-columns:1fr!important}.contact-icons{gap:8px}.contact-icon{width:38px;height:38px;font-size:16px}}
+</style>
+</head>
+<body class="parchment">
+
+<!-- ===== MARQUEE ===== -->
+<div style="background:#000;border-bottom:1px solid rgba(201,169,97,.15);padding:8px 0;overflow:hidden;font-size:10px;letter-spacing:.3em;text-transform:uppercase;font-family:'Cinzel',serif;color:rgba(201,169,97,.5)">
+<div class="marquee-top"><span style="margin:0 20px">Krypta_Tattoo</span><span style="margin:0 20px">•</span><span style="margin:0 20px">Ernesto Rodríguez Nariño</span><span style="margin:0 20px">•</span><span style="margin:0 20px">Santiago de Cuba</span><span style="margin:0 20px">•</span><span style="margin:0 20px">Krypta_Tattoo</span><span style="margin:0 20px">•</span><span style="margin:0 20px">Ernesto Rodríguez Nariño</span><span style="margin:0 20px">•</span><span style="margin:0 20px">Santiago de Cuba</span><span style="margin:0 20px">•</span></div>
+</div>
+
+<!-- ===== NAV ===== -->
+<header style="position:sticky;top:0;z-index:50;background:rgba(10,8,7,.93);backdrop-filter:blur(10px);border-bottom:1px solid rgba(201,169,97,.12)">
+<div style="max-width:1300px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:16px">
+<!-- Mini logo -->
+<div class="logo-image-frame logo-sm" style="flex-shrink:0;position:relative">
+<svg viewBox="0 0 180 180" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:200px;height:200px;overflow:visible;pointer-events:none;z-index:2">
+<defs><path id="topArcN" d="M 56,90 A 34,34 0 0,1 124,90" fill="none"/><path id="bottomArcN" d="M 124,90 A 34,34 0 0,1 56,90" fill="none"/></defs>
+<text font-family="Cinzel,serif" font-size="5" fill="#e6c878" letter-spacing="1.5" opacity="0.85" font-weight="600"><textPath href="#topArcN" startOffset="50%" text-anchor="middle">KRYPTA • TATTOO • ARS •</textPath></text>
+<text font-family="Cinzel,serif" font-size="5" fill="#e6c878" letter-spacing="1.5" opacity="0.85" font-weight="600"><textPath href="#bottomArcN" startOffset="50%" text-anchor="middle">• MEMORIA • CORPUS •</textPath></text>
+</svg>
+<div class="logo-image-circle">
+<img src="https://z-cdn-media.chatglm.cn/files/d6003751-be4c-4aa4-b925-6582a51f8567.jpg?auth_key=1896147681-6b867112c2074229a58840399ea806ff-0-93a6ad32301247bf8eb0b86242aaaad2" alt="KRYPTA" onerror="this.onerror=null;this.src='https://picsum.photos/seed/krypta-k-logo/150/150.jpg'">
+<div class="gold-polished"></div><div class="gold-specular"></div><div class="gold-sheen"></div>
+<div class="nib-halo"></div>
+<div class="nib-sparkle"><svg viewBox="0 0 100 100"><path d="M50 2 L53 47 L50 50 L47 47 Z" fill="#fff" opacity=".9"/><path d="M50 98 L53 53 L50 50 L47 53 Z" fill="#fff" opacity=".9"/><path d="M2 50 L47 53 L50 50 L47 47 Z" fill="#fff" opacity=".9"/><path d="M98 50 L53 53 L50 50 L53 47 Z" fill="#fff" opacity=".9"/><circle cx="50" cy="50" r="4" fill="#fff"/></svg></div>
+</div>
+</div>
+<!-- KRYPTA STUDIOS -->
+<div class="font-cinzel gold-text" style="font-size:20px;flex-shrink:0;line-height:1">KRYPTA STUDIOS</div>
+<!-- Barra separadora -->
+<div style="width:1px;height:30px;background:rgba(201,169,97,.2);flex-shrink:0"></div>
+<!-- Marquee enlaces dorados con destellos -->
+<nav style="flex:1;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)">
+<div class="nav-marquee">
+<a href="#artista" class="nav-gold">Artista</a><span class="nav-sep">✦</span>
+<a href="#galeria" class="nav-gold">Galería</a><span class="nav-sep">✦</span>
+<a href="#tatuajes" class="nav-gold">Tatuajes</a><span class="nav-sep">✦</span>
+<a href="#premios" class="nav-gold">Premios</a><span class="nav-sep">✦</span>
+<a href="#contacto" class="nav-gold">Contacto</a><span class="nav-sep">✦</span>
+<a href="#artista" class="nav-gold">Artista</a><span class="nav-sep">✦</span>
+<a href="#galeria" class="nav-gold">Galería</a><span class="nav-sep">✦</span>
+<a href="#tatuajes" class="nav-gold">Tatuajes</a><span class="nav-sep">✦</span>
+<a href="#premios" class="nav-gold">Premios</a><span class="nav-sep">✦</span>
+<a href="#contacto" class="nav-gold">Contacto</a><span class="nav-sep">✦</span>
+</div>
+</nav>
+</div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section id="top" class="noise vignette" style="position:relative;min-height:100vh;padding:60px 20px;overflow:hidden;background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(140,28,28,.25),transparent 60%),radial-gradient(ellipse 60% 80% at 50% 100%,rgba(0,0,0,.9),transparent 70%),var(--ink)">
+<div id="embers" style="position:absolute;inset:0;pointer-events:none"></div>
+<div class="reveal" style="position:relative;max-width:1150px;margin:0 auto">
+
+<!-- FRASE -->
+<p class="font-cormorant" style="font-size:clamp(18px,3vw,28px);color:var(--dim);font-style:italic;line-height:1.5;text-align:center;max-width:700px;margin:0 auto 40px">"Un estudio donde la piel se vuelve arte, el grabado se convierte en memoria y la pintura cobra alma."</p>
+
+<!-- 3 COLUMNAS: Foto | Promo | Contacto -->
+<div class="hero-grid" style="display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:30px;align-items:start;max-width:1100px;margin:0 auto">
+
+<!-- FOTO ARTISTA -->
+<div style="text-align:center">
+<div class="frame" style="aspect-ratio:3/4;overflow:hidden">
+<img src="https://z-cdn-media.chatglm.cn/files/46143f1c-c887-42ea-b995-82e85eb0e715.jpg?auth_key=1896202583-c9777fe48bca433fa3659233e97cebaf-0-fb5038f574fc416175f359b5d99b4e90" style="width:100%;height:100%;object-fit:cover;filter:sepia(.15) contrast(1.1) brightness(.95)" alt="Ernesto" onerror="this.onerror=null;this.src='https://picsum.photos/seed/krypta-artista/400/500.jpg'">
+</div>
+<div style="margin-top:12px">
+<div class="font-cinzel" style="font-size:14px;color:var(--bone);font-weight:600">Ernesto Rodríguez Nariño</div>
+<div style="font-size:10px;color:var(--gold);letter-spacing:.2em;text-transform:uppercase;margin-top:2px">Artista Plástico Profesional</div>
+<div style="display:flex;gap:20px;justify-content:center;margin-top:12px">
+<div><div class="stat-num" style="font-size:22px">500+</div><div style="font-size:.55rem;letter-spacing:.15em;text-transform:uppercase;color:var(--a8)">Clientes</div></div>
+<div><div class="stat-num" style="font-size:22px">5</div><div style="font-size:.55rem;letter-spacing:.15em;text-transform:uppercase;color:var(--a8)">Años arte</div></div>
+<div><div class="stat-num" style="font-size:22px">3</div><div style="font-size:.55rem;letter-spacing:.15em;text-transform:uppercase;color:var(--a8)">Años tatuaje</div></div>
+</div>
+</div>
+</div>
+
+<!-- PROMO -->
+<div style="text-align:center;padding:20px 0">
+<div class="eyebrow" style="margin-bottom:12px">Promoción</div>
+<p style="font-size:18px;color:var(--bone);line-height:1.6;margin-bottom:12px">Un tatuaje exclusivo de <strong class="gold-text" style="font-family:'Cinzel',serif;font-size:20px">KRYPTA TATTO</strong> en Altamira, Santiago de Cuba.</p>
+<p style="font-size:16px;color:var(--gold);margin-bottom:8px">📩 Llame para reservar cita</p>
+<p style="font-size:20px;color:var(--gold-b);font-weight:600;margin-bottom:12px">📲 <a href="tel:+5358471829" style="color:var(--gold-b);text-decoration:none">+53 58471829</a> / <a href="tel:+5352380122" style="color:var(--gold-b);text-decoration:none">+53 52380122</a></p>
+<p class="font-cormorant" style="font-size:14px;color:var(--a8);font-style:italic">Solo 3 espacios por semana — porque el arte merece tiempo</p>
+<div style="margin-top:20px"><a href="#contacto" class="btn-gold">Reservar Cita</a></div>
+</div>
+
+<!-- CONTACTO RÁPIDO -->
+<div style="text-align:center">
+<div class="eyebrow" style="margin-bottom:12px">Contacto</div>
+<p style="font-size:12px;color:var(--a8);line-height:1.8;margin-bottom:16px">Carretera de Punta Gorda # 695 e/ Varadero y Los Muros<br>Reparto Altamira<br>Santiago de Cuba, Cuba</p>
+<p style="font-size:12px;color:var(--a8);margin-bottom:4px">✉ frutti99.cu@gmail.com</p>
+<p style="font-size:12px;color:var(--a8);margin-bottom:16px">📲 58471829  /  52380122</p>
+<div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
+<a href="tel:+5358471829" class="contact-icon ci-call"><i class="fas fa-phone"></i></a>
+<a href="sms:58471829" class="contact-icon ci-sms"><i class="fas fa-comment-dots"></i></a>
+<a href="https://wa.me/5358471829" target="_blank" class="contact-icon ci-wa"><i class="fab fa-whatsapp"></i></a>
+<a href="https://m.me/ernesto.rodriguez.228333" target="_blank" class="contact-icon ci-fb"><i class="fab fa-facebook-messenger"></i></a>
+<a href="https://instagram.com/krypta_tatto" target="_blank" class="contact-icon ci-ig"><i class="fab fa-instagram"></i></a>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ===== SLIDESHOW + ESTILOS ===== -->
+<section id="tatuajes" class="noise" style="padding:60px 20px;background:var(--ink);position:relative">
+<div style="max-width:1200px;margin:0 auto">
+<div class="eyebrow" style="margin-bottom:8px">Galería de Estilos</div>
+<h2 class="section-title">Estilos de Tatuaje</h2>
+<div class="rule-gold" style="width:120px;margin-bottom:24px"></div>
+
+<div class="slideshow-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:24px">
+<!-- SLIDESHOW -->
+<div>
+<div class="slideshow" id="slideshow">
+<img src="https://picsum.photos/seed/k-bw-1/500/625.jpg" class="active" alt="Blackwork" data-style="Blackwork">
+<img src="https://picsum.photos/seed/k-rm-1/500/625.jpg" alt="Realismo" data-style="Realismo">
+<img src="https://picsum.photos/seed/k-nt-1/500/625.jpg" alt="Neotradicional" data-style="Neotradicional">
+<img src="https://picsum.photos/seed/k-tr-1/500/625.jpg" alt="Tradicional Americano" data-style="Tradicional Americano">
+<img src="https://picsum.photos/seed/k-mn-1/500/625.jpg" alt="Minimalista" data-style="Minimalista">
+<img src="https://picsum.photos/seed/k-dg-1/500/625.jpg" alt="Dark/Gótico" data-style="Dark/Gótico">
+<img src="https://picsum.photos/seed/k-3d-1/500/625.jpg" alt="3D" data-style="3D">
+<div class="slide-label" id="slideLabel">Blackwork</div>
+</div>
+</div>
+<!-- NOTAS DE ESTILOS -->
+<div id="styleNotes">
+<div class="style-note active" data-style="Blackwork"><span class="style-name">Blackwork</span><p class="style-desc">Líneas negras sólidas, relleno negro denso, precisión geométrica, alto contraste.</p></div>
+<div class="style-note" data-style="Realismo"><span class="style-name">Realismo</span><p class="style-desc">Hiperrealista en negro y gris, textura de piel fotorrealista, sombreado fino, detalle macro.</p></div>
+<div class="style-note" data-style="Neotradicional"><span class="style-name">Neotradicional</span><p class="style-desc">Contornos gruesos, colores vivos y saturados, enmarcado decorativo y audaz.</p></div>
+<div class="style-note" data-style="Tradicional Americano"><span class="style-name">Tradicional Americano</span><p class="style-desc">Colores planos, contornos negros gruesos, estética clásica de flash.</p></div>
+<div class="style-note" data-style="Minimalista"><span class="style-name">Minimalista</span><p class="style-desc">Línea fina de una sola aguja, delicado, mucho espacio negativo.</p></div>
+<div class="style-note" data-style="Dark/Gótico"><span class="style-name">Dark / Gótico</span><p class="style-desc">Negro y gris de alto contraste, atmosférico, ornamentado, sombreado dramático.</p></div>
+<div class="style-note" data-style="3D"><span class="style-name">3D</span><p class="style-desc">Ilusión tridimensional, profundidad hiperreal, sombras y luces realistas, efecto de relieve óptico.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ===== DISCIPLINAS ===== -->
+<section class="parchment noise" style="padding:60px 20px;position:relative">
+<div style="max-width:1200px;margin:0 auto">
+<div class="eyebrow" style="margin-bottom:8px">Cuatro Oficios</div>
+<h2 class="section-title">Disciplinas</h2>
+<div class="rule-gold" style="width:120px;margin-bottom:24px"></div>
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px" id="discGrid">
+<div class="disc-card"><i class="fas fa-paint-brush disc-icon"></i><div class="disc-name">Pintura</div><div class="disc-desc">Acuarela, retratos, encargos personalizados</div></div>
+<div class="disc-card"><i class="fas fa-pencil-alt disc-icon"></i><div class="disc-name">Dibujo</div><div class="disc-desc">Carboncillo, autorretratos, claroscuro</div></div>
+<div class="disc-card"><i class="fas fa-stamp disc-icon"></i><div class="disc-name">Grabado</div><div class="disc-desc">Colografía, serie Fulana, Depressio</div></div>
+<div class="disc-card"><i class="fas fa-fire disc-icon"></i><div class="disc-name">Tatuaje</div><div class="disc-desc">7 estilos, 500+ clientes, bioseguridad</div></div>
+</div>
+</div>
+</section>
+
+<!-- ===== FORMACIÓN ===== -->
+<section class="noise" style="padding:60px 20px;position:relative">
+<div style="max-width:800px;margin:0 auto">
+<div class="eyebrow" style="margin-bottom:8px">Camino Académico</div>
+<h2 class="section-title">Formación</h2>
+<div class="rule-gold" style="width:120px;margin-bottom:24px"></div>
+<div style="display:flex;flex-direction:column;gap:0">
+<div style="display:flex;gap:16px;align-items:flex-start"><div class="tl-dot"></div><div style="flex:1;padding-bottom:20px"><div class="cv-year">2021—2026</div><span style="font-size:13px">Licenciatura en Enseñanza Artística — Universidad de Oriente, Santiago de Cuba</span></div></div>
+<div style="display:flex;gap:16px;align-items:flex-start"><div class="tl-dot"></div><div style="flex:1;padding-bottom:20px"><div class="cv-year">2015—2019</div><span style="font-size:13px">Academia Profesional de Artes Plásticas José Joaquín Tejada</span></div></div>
+<div style="display:flex;gap:16px;align-items:flex-start"><div class="tl-dot"></div><div style="flex:1;padding-bottom:20px"><div class="cv-year">2023</div><span style="font-size:13px">Formación técnica en tatuaje y arte corporal (autodidacta)</span></div></div>
+<div style="display:flex;gap:16px;align-items:flex-start"><div class="tl-dot"></div><div style="flex:1"><div class="cv-year">2011—2014</div><span style="font-size:13px">Guitarra Clásica — Escuela de Música Lauro Fuentes</span></div></div>
+</div>
+</div>
+</section>
+
+<!-- ===== GALERÍA ===== -->
+<section id="galeria" class="noise" style="padding:60px 20px;background:var(--ink);position:relative">
+<div style="max-width:1200px;margin:0 auto">
+<div class="eyebrow" style="margin-bottom:8px">Obra Plástica</div>
+<h2 class="section-title">Galería</h2>
+<div class="rule-gold" style="width:120px;margin-bottom:24px"></div>
+<div class="gallery-grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px">
+<div class="art-card frame" style="aspect-ratio:2/3;grid-column:span 2;grid-row:span 2"><img src="https://picsum.photos/seed/k-gal-1/600/900.jpg" alt="Fulana"></div>
+<div class="art-card frame" style="aspect-ratio:1"><img src="https://picsum.photos/seed/k-gal-2/400/400.jpg" alt="Sobreviviente"></div>
+<div class="art-card frame" style="aspect-ratio:1"><img src="https://picsum.photos/seed/k-gal-3/400/400.jpg" alt="Cibercidio"></div>
+<div class="art-card frame" style="aspect-ratio:3/4"><img src="https://picsum.photos/seed/k-gal-4/400/500.jpg" alt="Acuarela"></div>
+<div class="art-card frame" style="aspect-ratio:3/4"><img src="https://picsum.photos/seed/k-gal-5/400/500.jpg" alt="Depressio"></div>
+<div class="art-card frame" style="aspect-ratio:4/3;grid-column:span 2"><img src="https://picsum.photos/seed/k-gal-6/600/450.jpg" alt="Wide"></div>
+<div class="art-card frame" style="aspect-ratio:1"><img src="https://picsum.photos/seed/k-gal-7/400/400.jpg" alt="Autorretrato"></div>
+<div class="art-card frame" style="aspect-ratio:1"><img src="https://picsum.photos/seed/k-gal-8/400/400.jpg" alt="Abstinencia"></div>
+<div class="art-card frame" style="aspect-ratio:1"><img src="https://picsum.photos/seed/k-gal-9/400/400.jpg" alt="Posición Fatal"></div>
+<div class="art-card frame" style="aspect-ratio:1"><img src="https://picsum.photos/seed/k-gal-10/400/400.jpg" alt="S/T"></div>
+<div class="art-card frame" style="aspect-ratio:3/4"><img src="https://picsum.photos/seed/k-gal-11/400/500.jpg" alt="Retrato"></div>
+<div class="art-card frame" style="aspect-ratio:3/4"><img src="https://picsum.photos/seed/k-gal-12/400/500.jpg" alt="Carboncillo"></div>
+</div>
+</div>
+</section>
+
+<!-- ===== TRAYECTORIA ===== -->
+<section class="parchment noise" style="padding:60px 20px;position:relative">
+<div style="max-width:800px;margin:0 auto">
+<div class="eyebrow" style="margin-bottom:8px">Camino Profesional</div>
+<h2 class="section-title">Trayectoria</h2>
+<div class="rule-gold" style="width:120px;margin-bottom:24px"></div>
+<div style="display:flex;flex-direction:column;gap:0">
+<div style="display:flex;gap:16px;align-items:flex-start"><div class="tl-dot"></div><div style="flex:1;padding-bottom:16px"><div class="cv-year">2025</div><span style="font-size:12px">5to Encuentro Internacional de Tatuajes de Cuba + Festival del Caribe Fiesta del Fuego</span></div></div>
+<div style="display:flex;gap:16px;align-items:flex-start"><div class="tl-dot"></div><div style="flex:1;padding-bottom:16px"><div class="cv-year">2023—</div><span style="font-size:12px">Tatuador independiente. 500+ clientes. 7 estilos especializados</span></div></div>
+<div style="display:flex;gap:16px;align-items:flex-start"><div class="tl-dot"></div><div style="flex:1;padding-bottom:16px"><div class="cv-year">2021—23</div><span style="font-size:12px">Instructor de Arte — Casa Cultural Antonio Maceo. Talleres comunitarios</span></div></div>
+<div style="display:flex;gap:16px;align-items:flex-start"><div class="tl-dot"></div><div style="flex:1;padding-bottom:16px"><div class="cv-year">2019—</div><span style="font-size:12px">Artista Plástico profesional. Encargos personalizados de pintura y grabado</span></div></div>
+<div style="display:flex;gap:16px;align-items:flex-start"><div class="tl-dot"></div><div style="flex:1"><div class="cv-year">2015—19</div><span style="font-size:12px">Academia José Joaquín Tejada. Primeras exposiciones y premios</span></div></div>
+</div>
+</div>
+</section>
+
+<!-- ===== EXPOSICIONES ===== -->
+<section class="noise" style="padding:60px 20px;background:var(--ink);position:relative">
+<div style="max-width:1200px;margin:0 auto">
+<div class="eyebrow" style="margin-bottom:8px">Salones & Muestras</div>
+<h2 class="section-title">Exposiciones</h2>
+<div class="rule-gold" style="width:120px;margin-bottom:24px"></div>
+<div class="expo-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:30px">
+<div>
+<div class="font-cinzel" style="font-size:16px;color:var(--gold);margin-bottom:12px;text-transform:uppercase;letter-spacing:.1em">Personales</div>
+<ul class="cv-list">
+<li><span class="cv-year">2023</span>Escaramujo — Chicharrones</li>
+<li><span class="cv-year">2022</span>Salón Pequeño Formato — Casa Matamoros</li>
+<li><span class="cv-year">2022</span>Arte con Papel — Santiago de Cuba</li>
+<li><span class="cv-year">2019</span>Depressio — Galería Rene Valdés</li>
+<li><span class="cv-year">2019</span>Salón David XXVI — Arte Soy</li>
+<li><span class="cv-year">2019</span>Terracota XXVIII — Casa de la Cerámica</li>
+<li><span class="cv-year">2018</span>Salón David XXV — Arte Soy</li>
+<li><span class="cv-year">2017</span>Salón David XXIV — La Confronta (UNEAC)</li>
+<li><span class="cv-year">2016</span>Salón David XXIII — Arte Universal</li>
+<li><span class="cv-year">2016</span>II Concurso Nacional de Colografía — Cienfuegos</li>
+</ul>
+</div>
+<div>
+<div class="font-cinzel" style="font-size:16px;color:var(--gold);margin-bottom:12px;text-transform:uppercase;letter-spacing:.1em">Colectivas</div>
+<ul class="cv-list">
+<li><span class="cv-year">2025</span>Festival del Caribe — Fiesta del Fuego (44°)</li>
+<li><span class="cv-year">2025</span>5to Encuentro Internacional de Tatuajes</li>
+<li><span class="cv-year">2019</span>Dolor Vs Arte — Galería Luis Mariano Frómeta</li>
+<li><span class="cv-year">2019</span>Expo Colectiva — Café Granget</li>
+<li><span class="cv-year">2019</span>David XXVI — Arte Soy</li>
+<li><span class="cv-year">2018</span>David XXV — Arte Soy</li>
+<li><span class="cv-year">2017</span>David XXIV — La Confronta</li>
+<li><span class="cv-year">2016</span>III Salón Colografía Belkys Ayón — Cienfuegos</li>
+<li><span class="cv-year">2016</span>Renacer — Galería Rene Valdés</li>
+<li><span class="cv-year">2015</span>Constantes y Variables — Prob-Arte IV</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ===== PREMIOS ===== -->
+<section id="premios" class="parchment noise" style="padding:60px 20px;position:relative">
+<div style="max-width:1000px;margin:0 auto">
+<div style="text-align:center;margin-bottom:24px"><div class="eyebrow" style="margin-bottom:8px">Reconocimientos</div><h2 class="section-title">Premios</h2><div class="rule-gold" style="width:100px;margin:8px auto 0"></div></div>
+<div class="awards-grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px">
+<div style="padding:20px 12px;text-align:center;border:1px solid rgba(201,169,97,.2);background:rgba(0,0,0,.3);position:relative"><div class="wax-seal" style="position:absolute;top:-14px;left:50%;transform:translateX(-50%)">1</div><i class="fas fa-trophy" style="color:var(--gold);font-size:22px;margin-top:6px;margin-bottom:6px"></i><div class="cv-year" style="display:block;margin-bottom:2px">2025</div><div class="font-cinzel" style="font-size:12px;text-transform:uppercase">3er Lugar</div><div style="font-size:9px;color:var(--a8);margin-top:2px">Encuentro Internacional</div></div>
+<div style="padding:20px 12px;text-align:center;border:1px solid rgba(201,169,97,.2);background:rgba(0,0,0,.3);position:relative"><div class="wax-seal" style="position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:radial-gradient(circle at 30% 30%,#e6c878,#c9a961,#8a6d35);color:#0a0807">2</div><i class="fas fa-medal" style="color:var(--gold);font-size:22px;margin-top:6px;margin-bottom:6px"></i><div class="cv-year" style="display:block;margin-bottom:2px">2022</div><div class="font-cinzel" style="font-size:12px;text-transform:uppercase">Gran Premio</div><div style="font-size:9px;color:var(--a8);margin-top:2px">Arte con Papel</div></div>
+<div style="padding:20px 12px;text-align:center;border:1px solid rgba(201,169,97,.2);background:rgba(0,0,0,.3);position:relative"><div class="wax-seal" style="position:absolute;top:-14px;left:50%;transform:translateX(-50%)">3</div><i class="fas fa-award" style="color:var(--gold);font-size:22px;margin-top:6px;margin-bottom:6px"></i><div class="cv-year" style="display:block;margin-bottom:2px">2018</div><div class="font-cinzel" style="font-size:12px;text-transform:uppercase">Premio</div><div style="font-size:9px;color:var(--a8);margin-top:2px">Salón David XXV</div></div>
+<div style="padding:20px 12px;text-align:center;border:1px solid rgba(201,169,97,.2);background:rgba(0,0,0,.3);position:relative"><div class="wax-seal" style="position:absolute;top:-14px;left:50%;transform:translateX(-50%)">4</div><i class="fas fa-award" style="color:var(--gold);font-size:22px;margin-top:6px;margin-bottom:6px"></i><div class="cv-year" style="display:block;margin-bottom:2px">2017</div><div class="font-cinzel" style="font-size:12px;text-transform:uppercase">Mención</div><div style="font-size:9px;color:var(--a8);margin-top:2px">Salón David XXIV</div></div>
+</div>
+</div>
+</section>
+
+<!-- ===== CONTACTO + FORMULARIO ===== -->
+<section id="contacto" class="noise" style="padding:60px 20px;background:var(--ink);position:relative">
+<div style="max-width:600px;margin:0 auto;padding:24px;background:rgba(0,0,0,.4);border:1px solid rgba(201,169,97,.2)">
+<div style="text-align:center;margin-bottom:16px">
+<div class="eyebrow" style="margin-bottom:4px">Reservar Cita</div>
+<h2 class="section-title" style="font-size:28px">Contacto</h2>
+<div class="rule-gold" style="width:80px;margin:4px auto 12px"></div>
+<p style="font-size:13px;color:var(--gold);margin-bottom:4px">📲 <a href="tel:+5358471829" style="color:var(--gold);text-decoration:none">58471829</a> / <a href="tel:+5352380122" style="color:var(--gold);text-decoration:none">52380122</a></p>
+<p class="font-cormorant" style="font-size:12px;color:var(--a8);font-style:italic">Solo 3 espacios por semana — porque el arte merece tiempo</p>
+</div>
+<form id="reservaForm" class="reserve-form" style="display:flex;flex-direction:column;gap:8px">
+<div class="form-row"><input type="text" name="nombre" placeholder="Nombre completo" required><input type="tel" name="telefono" placeholder="Su teléfono" required></div>
+<div class="form-row"><select name="estilo" required><option value="">Estilo</option><option>Blackwork</option><option>Realismo</option><option>Neotradicional</option><option>Tradicional Americano</option><option>Minimalista</option><option>Dark/Gótico</option><option>3D</option></select><input type="date" name="fecha" required></div>
+<textarea name="notas" placeholder="Descripción del diseño, tamaño, zona del cuerpo..." style="margin-bottom:8px"></textarea>
+</form>
+<!-- ICONOS solo (5 canales) -->
+<div class="contact-icons">
+<a href="tel:+5358471829" class="contact-icon ci-call" title="Llamar"><i class="fas fa-phone"></i></a>
+<button onclick="KRYPTA.procesar(document.getElementById('reservaForm'),'sms')" class="contact-icon ci-sms" style="border:none;cursor:pointer" title="SMS"><i class="fas fa-comment-dots"></i></button>
+<button onclick="KRYPTA.procesar(document.getElementById('reservaForm'),'whatsapp')" class="contact-icon ci-wa" style="border:none;cursor:pointer" title="WhatsApp"><i class="fab fa-whatsapp"></i></button>
+<button onclick="KRYPTA.procesar(document.getElementById('reservaForm'),'messenger')" class="contact-icon ci-fb" style="border:none;cursor:pointer" title="Messenger"><i class="fab fa-facebook-messenger"></i></button>
+<button onclick="KRYPTA.procesar(document.getElementById('reservaForm'),'instagram')" class="contact-icon ci-ig" style="border:none;cursor:pointer" title="Instagram"><i class="fab fa-instagram"></i></button>
+</div>
+</div>
+
+<!-- ESTUDIO (imagen inferior) -->
+<div style="max-width:600px;margin:24px auto 0;text-align:center">
+<div class="eyebrow" style="margin-bottom:8px">Estudio</div>
+<div class="frame" style="aspect-ratio:16/10;overflow:hidden">
+<img src="https://picsum.photos/seed/krypta-studio-workspace/600/375.jpg" style="width:100%;height:100%;object-fit:cover;filter:contrast(1.05) brightness(.9)" alt="Estudio de tatuaje" onerror="this.onerror=null;this.src='https://picsum.photos/seed/krypta-studio/600/375.jpg'">
+</div>
+<p style="font-size:10px;color:var(--a8);margin-top:6px">Sillón · lámpara · banqueta · guantes negros · máquina · tinta · agujas · transfer</p>
+</div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer style="background:#000;border-top:1px solid rgba(201,169,97,.12);padding:30px 20px;text-align:center">
+<div class="font-zincel gold-text" style="font-size:20px;margin-bottom:4px">KRYPTA STUDIOS</div>
+<p style="font-size:11px;color:var(--a8);line-height:1.6;margin-bottom:8px">Ernesto Rodríguez Nariño · Altamira, Santiago de Cuba<br>📲 58471829 / 52380122 · ✉ frutti99.cu@gmail.com</p>
+<div style="display:flex;gap:10px;justify-content:center;margin-bottom:12px">
+<a href="https://instagram.com/krypta_tatto" target="_blank" class="contact-icon ci-ig" style="width:34px;height:34px;font-size:14px"><i class="fab fa-instagram"></i></a>
+<a href="https://facebook.com/ernesto.rodriguez.228333" target="_blank" class="contact-icon ci-fb" style="width:34px;height:34px;font-size:14px"><i class="fab fa-facebook"></i></a>
+<a href="https://wa.me/5358471829" target="_blank" class="contact-icon ci-wa" style="width:34px;height:34px;font-size:14px"><i class="fab fa-whatsapp"></i></a>
+</div>
+<p style="font-size:9px;color:rgba(168,156,128,.4)">© <span id="year"></span> KRYPTA STUDIOS · Todos los derechos reservados</p>
+</footer>
+
+<script>
+(function(){
+'use strict';
+var CONFIG={sms:'58471829',whatsapp:'5358471829',messenger:'ernesto.rodriguez.228333',instagram:'krypta_tatto',zona:'Altamira, Santiago de Cuba'};
+var y=document.getElementById('year');if(y)y.textContent=new Date().getFullYear();
+var em=document.getElementById('embers');
+if(em){for(var i=0;i<18;i++){var e=document.createElement('div');e.className='ember';e.style.left=Math.random()*100+'%';e.style.animationDuration=(5+Math.random()*7)+'s';e.style.animationDelay=Math.random()*8+'s';em.appendChild(e);}}
+var io=new IntersectionObserver(function(e){e.forEach(function(i){if(i.isIntersecting){i.target.classList.add('in');io.unobserve(i.target);}})},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+// SLIDESHOW
+var slides=document.querySelectorAll('#slideshow img');
+var notes=document.querySelectorAll('#styleNotes .style-note');
+var labelEl=document.getElementById('slideLabel');
+var cur=0;
+function showSlide(idx){
+slides.forEach(function(s){s.classList.remove('active');});
+notes.forEach(function(n){n.classList.remove('active');});
+if(slides[idx])slides[idx].classList.add('active');
+if(notes[idx])notes[idx].classList.add('active');
+if(labelEl)labelEl.textContent=slides[idx]?slides[idx].getAttribute('data-style')||'':'';
+}
+showSlide(0);
+setInterval(function(){cur=(cur+1)%slides.length;showSlide(cur);},4000);
+// SMS
+function construirMensaje(d){var f=d.fecha?new Date(d.fecha+'T00:00').toLocaleDateString('es-CU',{weekday:'long',day:'numeric',month:'long',year:'numeric'}):'Por confirmar';return 'RESERVA KRYPTA TATTO\nCliente: '+d.nombre+'\nTel: '+d.telefono+'\nEstilo: '+d.estilo+'\nFecha: '+f+'\nNotas: '+(d.notas||'Sin notas')+'\n— '+CONFIG.zona;}
+function esIOS(){return /iPad|iPhone|iPod/.test(navigator.userAgent)}
+function alerta(msg){var a=document.getElementById('ka');if(!a){a=document.createElement('div');a.id='ka';a.style.cssText='position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,#c9a961,#8a6d35);color:#0a0807;padding:14px 28px;border-radius:4px;font-size:13px;z-index:99999;text-align:center;max-width:90%;box-shadow:0 8px 30px rgba(201,169,97,.4);transition:opacity .4s;opacity:0';document.body.appendChild(a);}a.textContent=msg;a.style.opacity='1';a.style.display='block';clearTimeout(a._t);a._t=setTimeout(function(){a.style.opacity='0';},4000);}
+function copiar(t){if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){alerta('✓ Mensaje copiado. Pégalo en el chat.');});}else{var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);alerta('✓ Mensaje copiado. Pégalo en el chat.');}}
+function guardar(d){var r=JSON.parse(localStorage.getItem('krypta_reservas')||'[]');r.push({nombre:d.nombre,telefono:d.telefono,estilo:d.estilo,fecha:d.fecha,notas:d.notas,envio:new Date().toISOString()});localStorage.setItem('krypta_reservas',JSON.stringify(r));}
+function enviarSMS(d){var m=construirMensaje(d);guardar(d);alerta('Abriendo SMS...');setTimeout(function(){window.location.href=esIOS()?'sms:'+CONFIG.sms+'&body='+encodeURIComponent(m):'sms:'+CONFIG.sms+'?body='+encodeURIComponent(m);},600);}
+function enviarWA(d){var m=construirMensaje(d);guardar(d);alerta('Abriendo WhatsApp...');setTimeout(function(){window.open('https://wa.me/'+CONFIG.whatsapp+'?text='+encodeURIComponent(m),'_blank');},600);}
+function enviarMS(d){var m=construirMensaje(d);copiar(m);guardar(d);setTimeout(function(){window.open('https://m.me/'+CONFIG.messenger,'_blank');},1200);}
+function enviarIG(d){var m=construirMensaje(d);copiar(m);guardar(d);setTimeout(function(){window.open('https://www.instagram.com/'+CONFIG.instagram,'_blank');},1200);}
+function procesar(form,canal){var data=new FormData(form);var d={nombre:(data.get('nombre')||'').trim(),telefono:(data.get('telefono')||'').trim(),estilo:data.get('estilo')||'',fecha:data.get('fecha')||'',notas:(data.get('notas')||'').trim()};if(!d.nombre){alerta('⚠ Escribe tu nombre');return;}if(!d.telefono){alerta('⚠ Escribe tu teléfono');return;}if(!d.estilo){alerta('⚠ Selecciona un estilo');return;}if(!d.fecha){alerta('⚠ Selecciona una fecha');return;}if(canal==='sms')enviarSMS(d);else if(canal==='whatsapp')enviarWA(d);else if(canal==='messenger')enviarMS(d);else if(canal==='instagram')enviarIG(d);}
+window.KRYPTA={config:CONFIG,procesar:procesar};
+})();
+</script>
+</body>
+</html>
