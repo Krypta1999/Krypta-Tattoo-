@@ -2,7 +2,7 @@
 
 Sitio web oficial de **Krypta Tattoo**, el estudio de tatuaje y taller de arte de Ernesto Rodríguez Nariño en Santiago de Cuba.
 
-Un Estudio donde la el dibujo y la pintura cobran vida, el grabado se vuelve memoria y el tatuaje se convierte en arte.
+Un Estudio donde el dibujo y la pintura cobran vida, el grabado se vuelve memoria y el tatuaje se convierte en arte.
 
 ## ✨ Características
 
